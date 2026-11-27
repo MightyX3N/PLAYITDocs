@@ -1,0 +1,64 @@
+# The documentation website, built by .github/workflows/pages.yml with MkDocs Material.
+# The pages themselves are the Markdown files in this repository; site/build.sh gathers them.
+site_name: PLAYITDocs
+site_description: How to build playit.gg into your own program
+site_url: https://mightyx3n.github.io/playitdocs/
+repo_url: https://github.com/MightyX3N/playitdocs
+repo_name: MightyX3N/playitdocs
+edit_uri: ""
+docs_dir: build/pages
+site_dir: build/site
+copyright: Released into the public domain (Unlicense)
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - Guide:
+      - 1. How playit works: docs/1-how-playit-works.md
+      - 2. Run the agent: docs/2-run-the-agent.md
+      - 3. Link an account: docs/3-link-an-account.md
+      - 4. Make tunnels: docs/4-make-tunnels.md
+      - 5. HTTPS addresses: docs/5-https-addresses.md
+      - 6. API reference: docs/6-api-reference.md
+      - 7. Problems and fixes: docs/7-problems-and-fixes.md
+      - 8. Testing without an account: docs/8-testing-without-an-account.md
+  - For AIs: AI-GUIDE.md
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn

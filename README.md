@@ -1,5 +1,7 @@
 # PLAYITDocs
 
+**Read it as a website: <https://mightyx3n.github.io/playitdocs/>**
+
 How to put [playit.gg](https://playit.gg) inside your own program: link a playit account, run the agent, make tunnels from code, and find the HTTPS addresses. Everything here was worked out while building playit into [ZeroOS](https://github.com/MightyX3N/ZeroOS), and was used against the real playit.gg in November 2026.
 
 playit has no public documentation for its API. What is written here comes from three places:
@@ -47,3 +49,7 @@ Both were run against the stand-in API from [8. Testing without an account](docs
 2. **Agent:** run `ghcr.io/playit-cloud/playit-agent` with `--network host` and `SECRET_KEY=<key>`. It carries the traffic; your program never does.
 3. **Tunnels:** with the header `Authorization: Agent-Key <key>`, `POST /v1/agents/rundata` gives the agent id, `POST /v1/tunnels/create` makes a tunnel to `127.0.0.1:<port>`, `POST /v1/tunnels/list` gives its public address a few seconds later, `POST /tunnels/delete` removes it.
 4. **HTTPS:** playit only lets a person make "Website (HTTPS)" tunnels (Premium), on playit.gg. Your program finds them in `rundata` and matches them to an app by local port.
+
+## Licence
+
+Public domain ([Unlicense](UNLICENSE)): copy any of it, code included, into anything.
