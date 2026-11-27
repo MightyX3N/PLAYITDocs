@@ -1,0 +1,22 @@
+# PLAYITDocs
+
+> How to build playit.gg (tunnels to a home computer) into a program: link an account with a claim code, run the official agent in Docker, create/list/delete tunnels through api.playit.gg with an Agent-Key, and find Premium HTTPS tunnels. Verified against the real service in November 2026.
+
+Start with AI-GUIDE.md: it holds every call, exact request bodies, rules and a checklist on one page.
+
+## Docs
+
+- [AI-GUIDE.md](AI-GUIDE.md): everything on one page, for an AI
+- [How playit works](docs/1-how-playit-works.md): account, agent, secret key, tunnel, regions, free vs Premium
+- [Run the agent](docs/2-run-the-agent.md): Docker command, host networking, certificate volume
+- [Link an account](docs/3-link-an-account.md): claim code flow and states
+- [Make tunnels](docs/4-make-tunnels.md): create, address, delete, staying in sync
+- [HTTPS addresses](docs/5-https-addresses.md): Website (HTTPS) tunnels made on playit.gg and found by the program
+- [API reference](docs/6-api-reference.md): every call, envelope, errors
+- [Problems and fixes](docs/7-problems-and-fixes.md): errors, lessons learned
+- [Testing without an account](docs/8-testing-without-an-account.md): strict stand-in API
+
+## Code
+
+- [examples/playit.sh](examples/playit.sh): bash + curl + jq, every step
+- [examples/playit_client.py](examples/playit_client.py): Python, standard library only
