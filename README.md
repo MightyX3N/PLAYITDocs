@@ -43,6 +43,10 @@ Where something was only seen in the source and not tried, the page says so.
 
 Both were run against the stand-in API from [8. Testing without an account](docs/8-testing-without-an-account.md).
 
+## As a skill for Claude
+
+[`playit-integration.skill`](https://github.com/MightyX3N/PLAYITDocs/releases/download/skill/playit-integration.skill) packs all of this as a skill: the rules and API on one page, the full docs as references and both example clients as scripts. Add it in Claude under Settings › Capabilities › Skills, and Claude uses it whenever a task touches playit. It is rebuilt from these docs on every change ([source](https://github.com/MightyX3N/PLAYITDocs/tree/main/skill/playit-integration)).
+
 ## The short version
 
 1. **Link:** make a random code, show the user `https://playit.gg/claim/<code>`, poll `POST /claim/setup` until it says `UserAccepted`, then `POST /claim/exchange` gives you the agent's **secret key**.
@@ -52,4 +56,4 @@ Both were run against the stand-in API from [8. Testing without an account](docs
 
 ## Licence
 
-Public domain ([Unlicense](UNLICENSE)): copy any of it, code included, into anything.
+Public domain ([Unlicense](https://github.com/MightyX3N/PLAYITDocs/blob/main/UNLICENSE)): copy any of it, code included, into anything.

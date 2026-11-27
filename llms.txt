@@ -20,3 +20,4 @@ Start with AI-GUIDE.md: it holds every call, exact request bodies, rules and a c
 
 - [examples/playit.sh](examples/playit.sh): bash + curl + jq, every step
 - [examples/playit_client.py](examples/playit_client.py): Python, standard library only
+- [playit-integration.skill](https://github.com/MightyX3N/PLAYITDocs/releases/download/skill/playit-integration.skill): all of the above packed as a Claude skill

@@ -1,0 +1,30 @@
+# Packs the docs into playit-integration.skill and keeps it on the "skill" release:
+# https://github.com/MightyX3N/PLAYITDocs/releases/tag/skill
+name: Skill
+on:
+  push:
+    branches: [main]
+    paths: [skill/**, docs/**, examples/**, site/build-skill.sh, .github/workflows/skill.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: skill
+  cancel-in-progress: true
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./site/build-skill.sh
+      - name: Put it on the release
+        run: |
+          notes="The playit.gg integration skill for Claude, built from commit ${GITHUB_SHA::7}. Add it in Claude under Settings > Capabilities > Skills."
+          if gh release view skill >/dev/null 2>&1; then
+            gh release edit skill --notes "$notes"
+          else
+            gh release create skill --title "playit-integration skill" --notes "$notes" --latest
+          fi
+          gh release upload skill build/playit-integration.skill --clobber
