@@ -1,5 +1,5 @@
 # Builds the documentation website from the Markdown in this repository and
-# publishes it on GitHub Pages: https://mightyx3n.github.io/playitdocs/
+# publishes it on GitHub Pages: https://mightyx3n.github.io/PLAYITDocs/
 name: Website
 on:
   push:

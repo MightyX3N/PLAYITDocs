@@ -2,9 +2,9 @@
 # The pages themselves are the Markdown files in this repository; site/build.sh gathers them.
 site_name: PLAYITDocs
 site_description: How to build playit.gg into your own program
-site_url: https://mightyx3n.github.io/playitdocs/
-repo_url: https://github.com/MightyX3N/playitdocs
-repo_name: MightyX3N/playitdocs
+site_url: https://mightyx3n.github.io/PLAYITDocs/
+repo_url: https://github.com/MightyX3N/PLAYITDocs
+repo_name: MightyX3N/PLAYITDocs
 edit_uri: ""
 docs_dir: build/pages
 site_dir: build/site

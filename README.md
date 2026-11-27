@@ -1,6 +1,6 @@
 # PLAYITDocs
 
-**Read it as a website: <https://mightyx3n.github.io/playitdocs/>**
+**Read it as a website: <https://mightyx3n.github.io/PLAYITDocs/>**
 
 How to put [playit.gg](https://playit.gg) inside your own program: link a playit account, run the agent, make tunnels from code, and find the HTTPS addresses. Everything here was worked out while building playit into [ZeroOS](https://github.com/MightyX3N/ZeroOS), and was used against the real playit.gg in November 2026.
 
